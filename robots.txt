@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Antes de publicar con dominio, reemplaza esta línea:
+# Sitemap: https://tudominio.com/sitemap.xml
