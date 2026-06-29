@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Textura rústica">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7c6959"/><stop offset=".54" stop-color="#b79f85"/><stop offset="1" stop-color="#e5d9c9"/></linearGradient></defs>
+      <defs><filter id="n"><feTurbulence baseFrequency=".55" numOctaves="4" seed="12" type="fractalNoise"/><feDisplacementMap in="SourceGraphic" scale="18"/></filter></defs><rect width="1200" height="900" fill="url(#g)"/><rect x="60" y="65" width="1080" height="770" rx="12" fill="#fff" opacity=".09" filter="url(#n)"/><path d="M0 690c220-150 370-30 610-130s360-80 590 30v310H0z" fill="#000" opacity=".12"/>
+      <rect x="54" y="54" width="350" height="96" rx="12" fill="#251f1b" opacity=".78"/>
+      <text x="82" y="94" fill="#fff" font-size="28" font-family="Arial, sans-serif" font-weight="700">Textura rústica</text>
+      <text x="82" y="126" fill="#f4efe8" font-size="18" font-family="Arial, sans-serif">relieve decorativo referencial</text>
+      <rect x="54" y="780" width="255" height="56" rx="28" fill="#fff" opacity=".9"/>
+      <text x="82" y="815" fill="#251f1b" font-size="17" font-family="Arial, sans-serif" font-weight="700">IMAGEN REFERENCIAL</text>
+    </svg>

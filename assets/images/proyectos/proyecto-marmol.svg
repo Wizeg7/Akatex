@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Marmoleado">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a89c90"/><stop offset=".54" stop-color="#e7ddcf"/><stop offset="1" stop-color="#8c8276"/></linearGradient></defs>
+      <rect width="1200" height="900" fill="url(#g)"/><g fill="none" stroke="#fff" stroke-linecap="round"><path opacity=".72" stroke-width="7" d="M-20 180C210 20 400 350 650 170S1010 120 1220 40"/><path opacity=".34" stroke-width="3" d="M-20 260C260 90 460 420 680 250S1010 240 1220 110"/><path opacity=".45" stroke-width="4" d="M-20 680C210 530 410 740 700 600S960 600 1220 470"/></g><circle cx="980" cy="650" r="280" fill="#000" opacity=".05"/>
+      <rect x="54" y="54" width="350" height="96" rx="12" fill="#282421" opacity=".78"/>
+      <text x="82" y="94" fill="#fff" font-size="28" font-family="Arial, sans-serif" font-weight="700">Marmoleado</text>
+      <text x="82" y="126" fill="#f4efe8" font-size="18" font-family="Arial, sans-serif">acabado de alta presencia</text>
+      <rect x="54" y="780" width="255" height="56" rx="28" fill="#fff" opacity=".9"/>
+      <text x="82" y="815" fill="#282421" font-size="17" font-family="Arial, sans-serif" font-weight="700">IMAGEN REFERENCIAL</text>
+    </svg>

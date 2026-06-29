@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Textura mineral decorativa">
+  <defs><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".012 .08" numOctaves="4"/><feColorMatrix values=".3 0 0 0 .55 0 .3 0 0 .51 0 0 .3 0 .45 0 0 0 1 0"/></filter></defs>
+  <rect width="1600" height="1000" fill="#d9d2c8"/>
+  <rect width="1600" height="1000" filter="url(#n)" opacity=".75"/>
+  <path d="M0 740c240-80 420-30 650-120 220-86 420-230 950-168v548H0Z" fill="#151515" opacity=".32"/>
+  <path d="M150 140h1100M240 240h900M90 850h1240" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+</svg>

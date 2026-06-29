@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Efecto granito">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4a4845"/><stop offset=".54" stop-color="#7b746b"/><stop offset="1" stop-color="#b9ac98"/></linearGradient></defs>
+      <defs><filter id="n"><feTurbulence baseFrequency=".18" numOctaves="5" seed="21"/><feColorMatrix values=".6 0 0 0 .18 0 .6 0 0 .16 0 0 .6 0 .14 0 0 0 .55 0"/></filter></defs><rect width="1200" height="900" fill="url(#g)"/><rect width="1200" height="900" filter="url(#n)" opacity=".95"/><circle cx="300" cy="250" r="260" fill="#fff" opacity=".06"/><circle cx="1000" cy="740" r="350" fill="#000" opacity=".1"/>
+      <rect x="54" y="54" width="350" height="96" rx="12" fill="#1d1d1c" opacity=".78"/>
+      <text x="82" y="94" fill="#fff" font-size="28" font-family="Arial, sans-serif" font-weight="700">Efecto granito</text>
+      <text x="82" y="126" fill="#f4efe8" font-size="18" font-family="Arial, sans-serif">muro decorativo referencial</text>
+      <rect x="54" y="780" width="255" height="56" rx="28" fill="#fff" opacity=".9"/>
+      <text x="82" y="815" fill="#1d1d1c" font-size="17" font-family="Arial, sans-serif" font-weight="700">IMAGEN REFERENCIAL</text>
+    </svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Servicios generales">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#65605a"/><stop offset=".54" stop-color="#aaa194"/><stop offset="1" stop-color="#d5c6b5"/></linearGradient></defs>
+      <defs><filter id="n"><feTurbulence baseFrequency=".45" numOctaves="3" seed="5" type="fractalNoise"/><feColorMatrix values=".7 0 0 0 .08 0 .7 0 0 .08 0 0 .7 0 .08 0 0 0 .38 0"/></filter></defs><rect width="1200" height="900" fill="url(#g)"/><rect width="1200" height="900" filter="url(#n)" opacity=".55"/><path d="M0 720C280 600 550 810 800 650s280 40 400-30v280H0z" fill="#000" opacity=".1"/>
+      <rect x="54" y="54" width="350" height="96" rx="12" fill="#252321" opacity=".78"/>
+      <text x="82" y="94" fill="#fff" font-size="28" font-family="Arial, sans-serif" font-weight="700">Servicios generales</text>
+      <text x="82" y="126" fill="#f4efe8" font-size="18" font-family="Arial, sans-serif">renovación y soluciones integrales</text>
+      <rect x="54" y="780" width="255" height="56" rx="28" fill="#fff" opacity=".9"/>
+      <text x="82" y="815" fill="#252321" font-size="17" font-family="Arial, sans-serif" font-weight="700">IMAGEN REFERENCIAL</text>
+    </svg>

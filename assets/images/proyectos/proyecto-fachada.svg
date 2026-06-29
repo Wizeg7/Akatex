@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Fachada">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202529"/><stop offset=".54" stop-color="#565a59"/><stop offset="1" stop-color="#a78d70"/></linearGradient></defs>
+      <rect width="1200" height="900" fill="url(#g)"/><path d="M0 0h780v900H0z" fill="#000" opacity=".18"/><path d="M55 110h420v540H55z" fill="#000" opacity=".18"/><path d="M85 145h360v300H85z" fill="#fff" opacity=".13"/><path d="M85 490h360v125H85z" fill="#fff" opacity=".08"/><path d="M850 0h350v900H850z" fill="#fff" opacity=".05"/><g stroke="#fff" opacity=".2"><path d="M850 180h350M850 360h350M850 540h350M850 720h350"/></g>
+      <rect x="54" y="54" width="350" height="96" rx="12" fill="#151718" opacity=".78"/>
+      <text x="82" y="94" fill="#fff" font-size="28" font-family="Arial, sans-serif" font-weight="700">Fachada</text>
+      <text x="82" y="126" fill="#f4efe8" font-size="18" font-family="Arial, sans-serif">revestimiento exterior referencial</text>
+      <rect x="54" y="780" width="255" height="56" rx="28" fill="#fff" opacity=".9"/>
+      <text x="82" y="815" fill="#151718" font-size="17" font-family="Arial, sans-serif" font-weight="700">IMAGEN REFERENCIAL</text>
+    </svg>
